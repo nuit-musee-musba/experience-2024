@@ -6,7 +6,9 @@ Une expérience interactive sur l'écran tactile du MusBA qui a eu lieu lors de 
 Réalisé par la promotion 2024 du MMI Bordeaux.
 
 ## Accéder à l'expérience
-> [!NOTE] Le site est fait pour un écran 4k de 1m50 x 1m, lisez #Simulation de l'écran tactile du MusBA ci-dessous
+
+> [!NOTE]
+> Le site est fait pour un écran 4k de 1m50 x 1m, lisez [Simulation de l'écran tactile du MusBA](#simulation-de-lécran-tactile-du-musba) ci-dessous
 
 Aller sur https://nuit-du-musba.mmibordeaux.com/run
 
